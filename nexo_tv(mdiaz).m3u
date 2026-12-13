@@ -6,7 +6,7 @@ http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="2mvstr.pe" tvg-logo="https://i.imgur.com/RouRM0N.png" group-title="PERÚ", Latina
 http://190.93.224.42/LATINA/index.m3u8
 
-#EXTINF:-1 tvg-id="475" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png" group-title="PERÚ", RPP TV
+#EXTINF:-1 tvg-id="475" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png" group-title="PERÚ", RPP
 http://190.93.224.42/RPP/index.m3u8
 
 #EXTINF:-1 tvg-id="4mvstr.pe" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0005.png" group-title="PERÚ", América TV
