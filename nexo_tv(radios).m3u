@@ -1,0 +1,40 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="PE | Radio Magica (88.3 FM)" tvg-logo="https://i.imgur.com/3hN5mrd.jpeg" group-title="RADIOS PERÚ", PE | Radio Magica (88.3 FM)
+https://mdstrm.com/audio/6839e28eb3fdc597ac2e2e43/live.m3u8
+
+#EXTINF:-1 tvg-id="PE | RPP (89.7 FM)" tvg-logo="https://i.imgur.com/nsVOVE9.jpeg" group-title="RADIOS PERÚ", PE | RPP (89.7 FM)
+https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/live.m3u8
+
+#EXTINF:-1 tvg-id="PE | La Zona (90.5 FM)" tvg-logo="https://i.imgur.com/p0xZ3sX.png" group-title="RADIOS PERÚ", PE | La Zona (90.5 FM)
+https://mdstrm.com/audio/5fada54116646e098d97e6a5/icecast.audio
+
+#EXTINF:-1 tvg-id="PE | Radio Disney (94.3 FM)" tvg-logo="https://i.imgur.com/3TS3vXK.png" group-title="RADIOS PERÚ", PE | Radio Disney (94.3 FM)
+https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_PER_LM.mp3
+
+#EXTINF:-1 tvg-id="PE | Radio Exitosa (95.5 FM)" tvg-logo="https://pbs.twimg.com/profile_images/1951269649280040961/RrU47Hlk_200x200.jpg" group-title="RADIOS PERÚ", PE | Radio Exitosa (95.5 FM)
+https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561
+
+#EXTINF:-1 tvg-id="PE | Radio Moda (97.3 FM)" tvg-logo="https://i.imgur.com/u6oOlqo.jpeg" group-title="RADIOS PERÚ", PE | Radio Moda (97.3 FM)
+https://mdstrm.com/audio/6839e1c82cc4c480fcd318dd/live.m3u8
+
+#EXTINF:-1 tvg-id="PE | Radio Oxigeno (102.1 FM)" tvg-logo="https://i.imgur.com/0W4hXl5.jpeg" group-title="RADIOS PERÚ", PE | Radio Oxigeno (102.1 FM)
+https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/icecast.audio
+
+#EXTINF:-1 tvg-id="AR | LOS40 (105.5 FM)" tvg-logo="https://i.imgur.com/aNv7XHD.jpeg" group-title="RADIOS ARGENTINA", AR | LOS40 (105.5 FM)
+https://frontend.radiohdvivo.com/los40/live?dist=los40-web-live_streaming_play
+
+#EXTINF:-1 tvg-id="AR | Cadena 3 (100.5 FM)" tvg-logo="https://i.imgur.com/KpnbVZB.jpeg" group-title="RADIOS ARGENTINA", AR | Cadena 3 (100.5 FM)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO3.mp3
+
+#EXTINF:-1 tvg-id="CL | Radio Cooperativa (93.3 FM)" tvg-logo="https://i.imgur.com/sjIeYar.jpeg" group-title="RADIOS CHILE", CL | Radio Cooperativa (93.3 FM)
+https://redirector.dps.live/cooperativafm/mp3/icecast.audio
+
+#EXTINF:-1 tvg-id="CL | ADN Radio (91.7 FM)" tvg-logo="https://i.imgur.com/wtGZRcV.jpeg" group-title="RADIOS CHILE", CL | ADN Radio (91.7 FM)
+https://playerservices.streamtheworld.com/pls/ADN.pls
+
+#EXTINF:-1 tvg-id="CO | Blu Radio (89.9 FM)" tvg-logo="https://i.imgur.com/sWi9JXa.jpeg" group-title="RADIOS COLOMBIA", CO | Blu Radio (89.9 FM)
+https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_BARRANQUILLA_ADP.aac
+
+#EXTINF:-1 tvg-id="CO | La Kalle (96.9 FM)" tvg-logo="https://i.imgur.com/Yptp4VB.jpeg" group-title="RADIOS COLOMBIA", CO | La Kalle (96.9 FM)
+https://playerservices.streamtheworld.com/api/livestream-redirect/LA_KALLE_ADP.aac
+
