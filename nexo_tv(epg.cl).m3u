@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/Publico/guia-de-programacion.xml"
+#EXTM3U url-tvg="https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml.gz"
 
 #EXTINF:-1 tvg-id="pe0009" tvg-logo="https://i.imgur.com/xbgEdK7.png" group-title="PERÚ", Willax
 http://190.93.224.42/WILLAX/index.m3u8
@@ -29,9 +29,6 @@ http://190.93.224.42/ATV/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0010" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png" group-title="PERÚ", RPP TV
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="pe0013" tvg-logo="https://i.imgur.com/7sXlOYf.png" group-title="PERÚ", Telelima
-https://cablered.iptvperu.tv:1936/cablered/Telelima/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0107" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0107.png" group-title="CHILE", Canal 13
 http://186.33.57.100:8000/play/a1yh/index.m3u8
