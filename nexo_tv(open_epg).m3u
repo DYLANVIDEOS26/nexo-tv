@@ -57,6 +57,9 @@ http://190.93.224.42/USMP/index.m3u8
 #EXTINF:-1 tvg-id="JusticiaTv.pe" tvg-logo="https://i.imgur.com/yjClr2L.png" group-title="PERÚ", Justicia TV
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
 
+#EXTINF:-1 tvg-id="NativaTv.pe" tvg-logo="https://i.imgur.com/EMAERXB.png" group-title="PERÚ", Nativa
+https://oneplay.iptvperu.tv:1936/static/nativa1.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0016.png" group-title="ARGENTINA", A24
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090622&extension=m3u8
 
