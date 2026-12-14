@@ -1,6 +1,6 @@
 # Nexo TV 📺
 
-TV 📺 and Radio 📻 free frol Latin America 🌎 like Peru 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
+TV 📺 and Radio 📻 free from Latin America 🌎 like Peru 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
 
 ---
 
