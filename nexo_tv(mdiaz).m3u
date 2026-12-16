@@ -16,7 +16,7 @@ http://190.93.224.42/AMERICA-TV/index.m3u8
 http://190.93.224.42/PANAMERICANA/index.m3u8
 
 #EXTINF:-1 tvg-id="8mvstr.pe" tvg-logo="https://i.imgur.com/ZLPPVn9.png" group-title="PERÚ", Canal N
-http://45.186.254.75:8000/play/a09i/index.m3u8
+http://190.108.83.69:8000/play/a07r/index.m3u8
 
 #EXTINF:-1 tvg-id="197dtv.pe" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png" group-title="PERÚ", TV Perú
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
@@ -385,7 +385,7 @@ http://45.185.163.75:8000/play/a0fo/index.m3u8
 http://38.190.100.202:8000/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-id="3mvstr.pe" tvg-logo="https://i.imgur.com/nxpA3OX.png" group-title="¡FÚTBOL!", Movistar Deportes Perú
-http://45.186.254.75:8000/play/a0es/index.m3u8
+http://190.108.83.69:8000/play/a07o/index.m3u8
 
 #EXTINF:-1 tvg-id="211mvstr.ar" tvg-logo="https://i.imgur.com/odVx6Qk.png" group-title="¡FÚTBOL!", PX Sports México
 http://187.245.231.227:8000/play/a0si/index.m3u8
@@ -571,7 +571,7 @@ https://cablered.iptvperu.tv:1936/cablered/foodnetwork_new/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/HGTV_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://i.imgur.com/JVbpSxr.png" group-title="ENTRETENIMIENTO", Movistar Plus Perú
-http://45.186.254.75:8000/play/a0et/index.m3u8
+http://190.108.83.69:8000/play/a086/index.m3u8
 
 #EXTINF:-1 tvg-id="561" tvg-logo="https://i.imgur.com/oY3MMaI.png" group-title="VARIADOS", Adult Swim
 https://cablered.iptvperu.tv:1936/cablered/adultswing_new/playlist.m3u8
