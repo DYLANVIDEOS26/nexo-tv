@@ -282,6 +282,12 @@ http://45.182.22.53:8000/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="CanalMultimedios.cr" tvg-logo="https://i.imgur.com/GcOUcqq.png" group-title="COSTA RICA", Canal 8 Multimedios
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 
+#EXTINF:-1 tvg-id="Canal9TVMax.pa" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/06/TV-Max-en-vivo-Online-696x385.png" group-title="PANAMÁ", TV Max
+http://181.78.121.15:8000/play/a00i/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal2dePanama.pa" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/06/TVN-Panam%C3%A1-en-vivo-Online-696x385.png" group-title="PANAMÁ", TVN 2
+http://181.78.121.15:8000/play/a00k/index.m3u8
+
 #EXTINF:-1 tvg-id="ClaroSports.uy" tvg-logo="https://i.imgur.com/9cbS34v.png" group-title="¡FÚTBOL!", Claro Sports Latinoamérica
 http://181.79.87.132:8000/play/a0dr/index.m3u8
 
