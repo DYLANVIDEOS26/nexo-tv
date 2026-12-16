@@ -163,22 +163,19 @@ http://181.78.211.244:8005/play/a088/index.m3u8
 http://181.78.211.244:8005/play/a087/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalAztecaUno.sv" tvg-logo="https://i.imgur.com/lKIehwC.png" group-title="MÉXICO", Azteca UNO
-http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/6278.m3u8
+http://tvdirect.pro:8080/live/tupadre10/Chrisxd10/6278.m3u
 
 #EXTINF:-1 tvg-id="CanalAzteca7.sv" tvg-logo="https://i.imgur.com/7RJasrw.png" group-title="MÉXICO", Azteca 7
-http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/6281.m3u8
+http://tvdirect.pro:8080/live/tupadre10/Chrisxd10/6259.m3u
 
 #EXTINF:-1 tvg-id="Canal5DeMexico.sv" tvg-logo="https://i.imgur.com/8yrUUhp.png" group-title="MÉXICO", Canal 5
-http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/6291.m3u8
+http://tvdirect.pro:8080/live/tupadre10/Chrisxd10/6291.m3u
 
 #EXTINF:-1 tvg-id="ADNNoticias.mx" tvg-logo="https://images.pluto.tv/channels/646ccd3681844c000974d6f4/colorLogoPNG_1785346155200.png" group-title="MÉXICO", ADN Noticias
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8?PlaylistM3UCL
 
 #EXTINF:-1 tvg-id="Canal11DeMexico.sv" tvg-logo="https://i.imgur.com/wbhRqNW.png" group-title="MÉXICO", Canal Once
 https://live2.canaloncelive.tv/oncemx/smil:oncemx.smil/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-id="NPlusForo.us" tvg-logo="https://i.imgur.com/NINFt3F.png" group-title="MÉXICO", N+ Foro
-http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/357580.m3u8
 
 #EXTINF:-1 tvg-id="CanalMilenioTV.sv" tvg-logo="https://i.imgur.com/DKipXqm.png" group-title="MÉXICO", Milenio TV
 https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
@@ -223,7 +220,7 @@ http://186.33.57.100:8000/play/a19i/index.m3u8
 http://186.33.57.100:8000/play/a19l/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalTCTelevision.ec" tvg-logo="https://i.imgur.com/F0QBKKN.png" group-title="ECUADOR", TC Televisión
-http://177.234.218.66:8084/play/a089/index.m3u8
+http://186.33.57.100:8000/play/a2bd/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalTeleamazonas.sv" tvg-logo="https://i.imgur.com/aXftxd6.png" group-title="ECUADOR", Teleamazonas
 http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
