@@ -201,9 +201,6 @@ http://205.235.6.29:8000/play/a0yg/index.m3u8
 #EXTINF:-1 tvg-id="ec0002" tvg-logo="https://i.imgur.com/aXftxd6.png" group-title="ECUADOR", Teleamazonas
 http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
 
-#EXTINF:-1 tvg-id="sv0005" tvg-logo="https://i.imgur.com/XpjBKhb.png" group-title="EL SALVADOR", Canal 12
-http://45.182.22.53:8000/play/a09b/index.m3u8
-
 #EXTINF:-1 tvg-id="sv0001" tvg-logo="https://i.imgur.com/JvUO2Pe.png" group-title="EL SALVADOR", Canal 2
 http://45.182.22.53:8000/play/a0ag/index.m3u8
 
@@ -212,6 +209,9 @@ http://45.182.22.53:8000/play/a07l/index.m3u8
 
 #EXTINF:-1 tvg-id="sv0003" tvg-logo="https://i.imgur.com/7gPQh39.png" group-title="EL SALVADOR", Canal 6
 http://45.182.22.53:8000/play/a09a/index.m3u8
+
+#EXTINF:-1 tvg-id="sv0005" tvg-logo="https://i.imgur.com/XpjBKhb.png" group-title="EL SALVADOR", Canal 12
+http://45.182.22.53:8000/play/a09b/index.m3u8
 
 #EXTINF:-1 tvg-id="sv0006" tvg-logo="https://i.imgur.com/Jyx5NZj.png" group-title="EL SALVADOR", Canal 21
 http://45.182.22.53:8000/play/a0bo/index.m3u8
@@ -276,9 +276,6 @@ http://45.182.22.53:8000/play/a09n/index.m3u8
 #EXTINF:-1 tvg-id="1418" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png" group-title="¡FÚTBOL!", ESPN Premium Argentina
 http://45.188.229.33:8000/play/a1di/index.m3u8
 
-#EXTINF:-1 tvg-id="1409" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0409.png" group-title="¡FÚTBOL!", TyC Sports Argentina
-http://181.66.249.246:8000/play/a017/index.m3u8
-
 #EXTINF:-1 tvg-id="0418" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png" group-title="¡FÚTBOL!", ESPN Premium Chile
 http://38.252.208.34:40000/play/a0mi/index.m3u8
 
@@ -287,6 +284,9 @@ http://38.252.208.34:40000/play/a0se/index.m3u8
 
 #EXTINF:-1 tvg-id="0401" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0404.png" group-title="¡FÚTBOL!", TNT Sports Premium Chile
 http://38.252.208.34:40000/play/a0mb/index.m3u8
+
+#EXTINF:-1 tvg-id="1409" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0409.png" group-title="¡FÚTBOL!", TyC Sports Argentina
+http://181.66.249.246:8000/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="0429" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="¡FÚTBOL!", Win Sports Colombia
 http://152.231.29.139:8000/play/a0g4/index.m3u8
@@ -537,6 +537,9 @@ https://cablered.iptvperu.tv:1936/cablered/telemundo_new/playlist.m3u8
 #EXTINF:-1 tvg-id="0204" tvg-logo="https://i.imgur.com/leLnSKw.png" group-title="NOTICIAS", Telesur
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="0217" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0217.png" group-title="NOTICIAS", FOX News Channel
+http://138.121.15.230:9002/FOX-NEWS/index.m3u8
+
 #EXTINF:-1 tvg-id="0206" tvg-logo="https://i.imgur.com/vqflNtQ.png" group-title="NOTICIAS", France 24 en Español
 https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8
 
@@ -554,9 +557,6 @@ https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0213" tvg-logo="https://i.imgur.com/MZWrnLi.png" group-title="NOTICIAS", Euronews Español
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
-
-#EXTINF:-1 tvg-id="0217" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0217.png" group-title="NOTICIAS", FOX News Channel
-http://138.121.15.230:9002/FOX-NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="co1001" tvg-logo="https://i.imgur.com/eRPVeOF.png" group-title="INTERNACIONAL", Caracol Internacional
 http://168.196.127.137:6001/play/a09m/index.m3u8
